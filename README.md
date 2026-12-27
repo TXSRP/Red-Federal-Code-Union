@@ -135,7 +135,7 @@ This project is licensed under the custom **RFCUFUL License**.
 
 ## Red FCU Logo
 
-![Red FCU Logo](https://github.com/TXSRP/Red-Federal-Code-Union/raw/main/Screenshots/Codepilot.Logo.jpg)
+![Red FCU Logo](https://github.com/TXSRP/Red-Federal-Code-Union/blob/main/Screenshots/RedFCU.Icon.Logo.png)
 
 ## Red FCU Photo 1
 
